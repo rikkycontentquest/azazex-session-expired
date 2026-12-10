@@ -1,4 +1,4 @@
-import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
+import { chmodSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -11,8 +11,6 @@ if (LINE.length > 199) {
 
 // Grader mounts /output empty and writable; files must be world-readable.
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-mkdirSync(outDir, { recursive: true, mode: 0o755 });
-chmodSync(outDir, 0o755);
 const outLine = join(outDir, "line.txt");
 writeFileSync(outLine, LINE + "\n", { mode: 0o644 });
 chmodSync(outLine, 0o644);
