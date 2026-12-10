@@ -1,9 +1,11 @@
-# NOTES — why this line
+# Kenapa baris ini
 
-**Line:** `Your session has expired, please log in again. So has the password you were about to reset it with.`
+**Baris final**
 
-- **Timing:** the notice lands at the exact moment the user is locked out. The punchline attacks the very next step the user was about to take (resetting the password), so it reads as the system talking back at the worst possible second.
-- **Originality:** the obvious directions ("clear your cookies", "browsers am I right", "have you tried turning it off") are all taken. This one instead implies the session and the password died together, which is a fresher angle and stays true to the source notice, word for word.
-- **Economy:** 99 characters, one added sentence, zero setup. The second sentence only works because the first is quoted verbatim, so no words are wasted re-explaining the joke.
+> Your session has expired, please log in again. So has the password you were about to reset it with.
 
-Deterministic, dependency-free, Node 22. Writes the same line to stdout and to `line.txt` (root) and `output/line.txt` (mode 0644).
+**Timing.** Notice "session expired" selalu datang setelah situs diam-diam menghabiskan waktu user, dan biasanya tepat sebelum user mengetik sesuatu yang penting. Twist-nya menyerang momen paling manusiawi: user panik mau reset password, lalu sadar password yang mau dipakai untuk reset ikut kedaluwarsa di kepala sendiri. Sakitnya bukan di sesi, tapi di ingatan.
+
+**Originalitas.** Arah umum untuk bounty ini adalah lelucon soal kematian sesi, cookie, atau "relog dulu". Entry ini tidak menyerang sistemnya, tapi menyerang user: kredensial yang dipegang user juga "expired". Kembaran dengan pemenang sejenis (self-deprecating twist setelah notice resmi) dijaga lewat subjek yang spesifik: password untuk reset, bukan sesi atau cookie.
+
+**Ekonomi kata.** 99 karakter dari budget 199. Kalimat pertama utuh persis seperti notice asli (46 char) supaya pembaca merasa ini copy-paste resmi; satu kalimat kedua (53 char) tanpa kata sifat, tanpa emoji, tanpa penjelasan. Kegunaan kata "password" dan "reset" spesifik dan tidak generik.
